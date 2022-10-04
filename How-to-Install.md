@@ -13,7 +13,7 @@ Currently, this application requires three IFTTT Webhooks
 * movie_readded
 * issue
 
-The first two are needed if you're unable to use PHP cURL to call the API on your Radarr server. A future release will test for this functionality and default to use PHP cURL if possible. 
+The first two are needed if you're unable to use PHP cURL to call the API on your Radarr server. A future release will test for this functionality and default to use PHP cURL if possible, which would make these webhooks unnecessary. 
 
 The third webhook is required for creating new issues in GitHub. A future release will allow you to disable the need for this webhook if you choose.
 
