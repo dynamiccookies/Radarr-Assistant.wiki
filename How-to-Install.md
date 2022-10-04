@@ -4,6 +4,8 @@
   - Enable the PHP zip extension (required for automatic updates)
 - Ensure your web server can contact your Radarr server (may need to open the port on your router)
 - Ensure your users can access your web server (may need to open the port on your router)
+- IFTTT Account (free)
+- GitHub Account (free)
 
 ## Setup IFTTT Webhooks
 Currently, this application requires three IFTTT Webhooks
