@@ -23,7 +23,7 @@ The version number will change as new releases are published on GitHub. The appl
 Clicking on the version number will take you to the [GitHub release page](https://github.com/dynamiccookies/Radarr-Assistant/releases), which includes notes about what has been added, changed, or removed in the release.
 
 ## Report Issue Link
-Use the Report Issue link to submit any issues you've noticed in Radarr Assistant or to request any new features you'd like to added.
+Use the Report Issue link to submit any issues you've noticed in Radarr Assistant or to request any new features you'd like to have added.
 
 Clicking on the Report Issue link will open the following form where you can enter the subject of your issue or feature request and a detailed description. When you click Submit, the form contents will be entered as an [Issue in the GitHub repository](https://github.com/dynamiccookies/Radarr-Assistant/issues).
 
