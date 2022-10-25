@@ -70,14 +70,14 @@ Each tile will show the following items:
 ## Release Date
 When a movie exists in the Internet Movie Database (IMDb) or The Movie Database (TMDB) but has not yet been released, the release date will appear under the movie poster. 
 
-If the release date is less than 90 days away, hovering over the release date will show the number of days remaining.
+If the release date is less than 90 days away, hovering over the release date (not available on mobile) will show the number of days remaining.
 
 ![image](https://user-images.githubusercontent.com/9450183/193698838-d6da9d57-3857-4363-ad20-e1e586c7f9c4.png)
 
 ## Rating
 If a movie has a rating, it will be shown as 5 stars partially filled in to represent the rating. 
 
-Hover over the stars to see the exact rating and the total number of votes used to calculate the rating.
+Hover over the stars (not available on mobile) to see the exact rating and the total number of votes used to calculate the rating.
 
 ![image](https://user-images.githubusercontent.com/9450183/193699473-46527daf-b78b-4f32-95f7-b4c9873f1124.png)
 
